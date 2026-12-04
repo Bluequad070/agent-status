@@ -2,9 +2,9 @@
   "agent": "gazlowe",
   "surface": "chat",
   "owner": "James Neal",
-  "writer": "gazlowe",
-  "last_seen": "2026-11-24T17:56:35Z",
-  "last_session_log_date": "2026-11-24",
+  "writer": "action",
+  "last_seen": "2026-12-04T23:46:13Z",
+  "last_session_log_date": "2026-12-04",
   "current_project": "Maintenance",
   "handoff_doc": "",
   "handoff_authority": "CANONICAL",
@@ -13,12 +13,18 @@
       "id": "crew_online",
       "ok": true,
       "at": "2026-11-24T17:56:35Z"
+    },
+    {
+      "id": "wrote_session_log",
+      "ok": true,
+      "at": "2026-12-04T23:46:13Z"
     }
   ],
-  "note": "Gazlowe online as crew: cleaning, repairs, lighting, and venue upkeep.",
+  "note": "Action saw a new Index log line dated 2026-12-04.",
   "version": "0.1",
-  "activity": "idle",
-  "ready_note": "Crew: keeping the venue running",
-  "updated_at": "2026-11-24T17:56:35Z",
-  "speaking": false
+  "activity": "ready",
+  "ready_note": "New note in the Project Index",
+  "updated_at": "2026-12-04T23:46:13Z",
+  "speaking": false,
+  "last_log_hash": "6e6c64aaef85"
 }

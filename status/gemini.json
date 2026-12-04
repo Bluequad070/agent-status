@@ -2,8 +2,8 @@
   "agent": "gemini",
   "surface": "chat",
   "owner": "James Neal",
-  "writer": "claude-code",
-  "last_seen": "2026-11-22T20:21:41Z",
+  "writer": "action",
+  "last_seen": "2026-12-04T23:46:13Z",
   "last_session_log_date": "2026-11-22",
   "current_project": "none",
   "handoff_doc": "",
@@ -15,18 +15,21 @@
       "at": "2026-11-22T20:21:41Z"
     },
     {
-      "id": "wrote_session_log",
-      "ok": true,
-      "at": "2026-11-22T20:21:41Z"
-    },
-    {
       "id": "can_fetch_dashboard",
       "ok": false,
       "at": "2026-11-22T09:02:43Z"
+    },
+    {
+      "id": "wrote_session_log",
+      "ok": true,
+      "at": "2026-12-04T23:46:13Z"
     }
   ],
-  "note": "Roll call check-in logged in the Index 2026-11-22 (read Index, spec, Personal Handoff; could not fetch the board). Written by Claude Code from the Index.",
+  "note": "Action saw a new Index log line dated 2026-11-22.",
   "version": "0.1",
-  "activity": "idle",
-  "speaking": false
+  "activity": "ready",
+  "speaking": false,
+  "last_log_hash": "b042ca670e90",
+  "ready_note": "New note in the Project Index",
+  "updated_at": "2026-12-04T23:46:13Z"
 }

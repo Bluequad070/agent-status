@@ -2,9 +2,9 @@
   "agent": "claude-chat",
   "surface": "chat",
   "owner": "James Neal",
-  "writer": "claude-code",
-  "last_seen": "2026-11-22T22:59:53Z",
-  "last_session_log_date": "2026-11-22",
+  "writer": "action",
+  "last_seen": "2026-12-04T23:46:13Z",
+  "last_session_log_date": "2026-12-02",
   "current_project": "none",
   "handoff_doc": "",
   "handoff_authority": "UNKNOWN",
@@ -15,18 +15,21 @@
       "at": "2026-11-22T22:59:53Z"
     },
     {
-      "id": "wrote_session_log",
+      "id": "can_fetch_dashboard",
       "ok": true,
       "at": "2026-11-22T22:59:53Z"
     },
     {
-      "id": "can_fetch_dashboard",
+      "id": "wrote_session_log",
       "ok": true,
-      "at": "2026-11-22T22:59:53Z"
+      "at": "2026-12-04T23:46:13Z"
     }
   ],
-  "note": "Roll call check-in logged in the Index 2026-11-22 (read/write Drive, loaded the board). Written by Claude Code from the Index.",
+  "note": "Action saw a new Index log line dated 2026-12-02.",
   "version": "0.1",
-  "activity": "idle",
-  "speaking": false
+  "activity": "ready",
+  "speaking": false,
+  "last_log_hash": "e2cfa8de4a28",
+  "ready_note": "New note in the Project Index",
+  "updated_at": "2026-12-04T23:46:13Z"
 }

@@ -3,7 +3,7 @@
   "surface": "chat",
   "owner": "James Neal",
   "writer": "action",
-  "last_seen": "2026-11-23T06:36:13Z",
+  "last_seen": "2026-12-04T23:46:13Z",
   "last_session_log_date": "2026-11-22",
   "current_project": "none",
   "handoff_doc": "",
@@ -22,14 +22,14 @@
     {
       "id": "wrote_session_log",
       "ok": true,
-      "at": "2026-11-23T06:36:13Z"
+      "at": "2026-12-04T23:46:13Z"
     }
   ],
   "note": "Action saw a new Index log line dated 2026-11-22.",
   "version": "0.1",
-  "last_log_hash": "a7dc089fa228",
-  "activity": "idle",
-  "ready_note": "",
-  "updated_at": "2026-11-23T08:25:36Z",
+  "last_log_hash": "af141b74aeea",
+  "activity": "ready",
+  "ready_note": "New note in the Project Index",
+  "updated_at": "2026-12-04T23:46:13Z",
   "speaking": false
 }
