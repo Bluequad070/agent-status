@@ -24,7 +24,7 @@ import urllib.request
 from datetime import datetime, timedelta, timezone
 
 AGENTS = ["claude-chat", "claude-code", "codex", "chatgpt", "gemini", "grok", "gazlowe"]
-CHAT_AGENTS = ["claude-chat", "chatgpt", "gemini", "grok"]
+CHAT_AGENTS = ["claude-chat", "chatgpt", "gemini", "grok", "gazlowe"]
 FRESH_HOURS, STALE_HOURS, LOG_DAYS, FLAP_WINDOW_MIN = 24, 72, 7, 60
 HISTORY_KEEP_HOURS = 3
 RANK = {"x": 0, "flapping": 0, "red": 1, "pending": 2, "green": 3, "double-green": 4}
@@ -129,13 +129,15 @@ def overall(states):
 
 # --- Index log parsing (chat agents) -------------------------------------------
 
-LOG_LINE = re.compile(r"(\d{4}-\d{2}-\d{2})\s*(?:—|–|-|:)\s*([^:\n]{1,60}?):")
+LOG_LINE = re.compile(r"(\d{4}-\d{2}-\d{2})\s*(?:—|–|-|:)\s*([^:\n]{1,80}?):")
 
 
 def agent_for_name(name):
     n = name.lower()
     if "code" in n or "codex" in n:
         return None  # code agents write their own files
+    if "gazlowe" in n:
+        return "gazlowe"  # before "grok": "Gazlowe (Grok)" is Gazlowe
     if "chatgpt" in n:
         return "chatgpt"
     if "gemini" in n:
@@ -219,7 +221,7 @@ def read_index_text():
             params={"mimeType": "text/plain"}, timeout=30)
         if r.status_code != 200:
             raise RuntimeError("Drive export HTTP %d" % r.status_code)
-        return r.text
+        return r.content.decode("utf-8", "replace")  # r.text guesses latin-1 and breaks the em dash
     url = os.environ.get("INDEX_TXT_URL", "").strip()
     if url:
         return fetch(url, timeout=30)[1].decode("utf-8", "replace")
