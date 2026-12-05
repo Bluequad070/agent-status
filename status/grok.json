@@ -28,8 +28,8 @@
   "note": "Action saw a new Index log line dated 2026-11-22.",
   "version": "0.1",
   "last_log_hash": "af141b74aeea",
-  "activity": "ready",
-  "ready_note": "New note in the Project Index",
-  "updated_at": "2026-12-04T23:46:13Z",
+  "activity": "idle",
+  "ready_note": "",
+  "updated_at": "2026-12-05T00:23:27Z",
   "speaking": false
 }

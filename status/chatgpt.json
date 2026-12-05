@@ -27,9 +27,9 @@
   ],
   "note": "Action saw a new Index log line dated 2026-11-22.",
   "version": "0.1",
-  "activity": "ready",
+  "activity": "idle",
   "speaking": false,
   "last_log_hash": "bcbc98245399",
-  "ready_note": "New note in the Project Index",
-  "updated_at": "2026-12-04T23:46:13Z"
+  "ready_note": "",
+  "updated_at": "2026-12-05T00:23:27Z"
 }
