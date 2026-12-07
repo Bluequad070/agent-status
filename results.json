@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-07T22:54:21Z",
+  "checked_at": "2026-12-07T23:50:55Z",
   "base": "https://bluequad070.github.io/agent-status/",
   "pause_seconds": 45,
   "overall": "x",
@@ -9,19 +9,19 @@
       "state": "x",
       "first": {
         "ok": false,
-        "stale": false,
+        "stale": true,
         "reasons": [
-          "last_seen older than 24h"
+          "last_seen older than 72h (stale)"
         ],
-        "at": "2026-12-07T22:53:35Z"
+        "at": "2026-12-07T23:50:10Z"
       },
       "second": {
         "ok": false,
-        "stale": false,
+        "stale": true,
         "reasons": [
-          "last_seen older than 24h"
+          "last_seen older than 72h (stale)"
         ],
-        "at": "2026-12-07T22:54:20Z"
+        "at": "2026-12-07T23:50:55Z"
       },
       "last_seen": "2026-12-04T23:46:13Z",
       "current_project": "none"
@@ -35,7 +35,7 @@
           "last_seen older than 72h (stale)",
           "session log older than 7 days"
         ],
-        "at": "2026-12-07T22:53:35Z"
+        "at": "2026-12-07T23:50:10Z"
       },
       "second": {
         "ok": false,
@@ -44,7 +44,7 @@
           "last_seen older than 72h (stale)",
           "session log older than 7 days"
         ],
-        "at": "2026-12-07T22:54:21Z"
+        "at": "2026-12-07T23:50:55Z"
       },
       "last_seen": "2026-11-23T04:11:38Z",
       "current_project": "Agent Status System"
@@ -58,7 +58,7 @@
           "last_seen older than 72h (stale)",
           "session log older than 7 days"
         ],
-        "at": "2026-12-07T22:53:35Z"
+        "at": "2026-12-07T23:50:10Z"
       },
       "second": {
         "ok": false,
@@ -67,7 +67,7 @@
           "last_seen older than 72h (stale)",
           "session log older than 7 days"
         ],
-        "at": "2026-12-07T22:54:21Z"
+        "at": "2026-12-07T23:50:55Z"
       },
       "last_seen": "2026-11-22T20:21:41Z",
       "current_project": "none"
@@ -76,21 +76,21 @@
       "state": "x",
       "first": {
         "ok": false,
-        "stale": false,
+        "stale": true,
         "reasons": [
-          "last_seen older than 24h",
+          "last_seen older than 72h (stale)",
           "session log older than 7 days"
         ],
-        "at": "2026-12-07T22:53:35Z"
+        "at": "2026-12-07T23:50:10Z"
       },
       "second": {
         "ok": false,
-        "stale": false,
+        "stale": true,
         "reasons": [
-          "last_seen older than 24h",
+          "last_seen older than 72h (stale)",
           "session log older than 7 days"
         ],
-        "at": "2026-12-07T22:54:21Z"
+        "at": "2026-12-07T23:50:55Z"
       },
       "last_seen": "2026-12-04T23:46:13Z",
       "current_project": "none"
@@ -99,21 +99,21 @@
       "state": "x",
       "first": {
         "ok": false,
-        "stale": false,
+        "stale": true,
         "reasons": [
-          "last_seen older than 24h",
+          "last_seen older than 72h (stale)",
           "session log older than 7 days"
         ],
-        "at": "2026-12-07T22:53:35Z"
+        "at": "2026-12-07T23:50:10Z"
       },
       "second": {
         "ok": false,
-        "stale": false,
+        "stale": true,
         "reasons": [
-          "last_seen older than 24h",
+          "last_seen older than 72h (stale)",
           "session log older than 7 days"
         ],
-        "at": "2026-12-07T22:54:21Z"
+        "at": "2026-12-07T23:50:55Z"
       },
       "last_seen": "2026-12-04T23:46:13Z",
       "current_project": "none"
@@ -122,21 +122,21 @@
       "state": "x",
       "first": {
         "ok": false,
-        "stale": false,
+        "stale": true,
         "reasons": [
-          "last_seen older than 24h",
+          "last_seen older than 72h (stale)",
           "session log older than 7 days"
         ],
-        "at": "2026-12-07T22:53:35Z"
+        "at": "2026-12-07T23:50:10Z"
       },
       "second": {
         "ok": false,
-        "stale": false,
+        "stale": true,
         "reasons": [
-          "last_seen older than 24h",
+          "last_seen older than 72h (stale)",
           "session log older than 7 days"
         ],
-        "at": "2026-12-07T22:54:21Z"
+        "at": "2026-12-07T23:50:55Z"
       },
       "last_seen": "2026-12-04T23:46:13Z",
       "current_project": "none"
@@ -145,19 +145,19 @@
       "state": "x",
       "first": {
         "ok": false,
-        "stale": false,
+        "stale": true,
         "reasons": [
-          "last_seen older than 24h"
+          "last_seen older than 72h (stale)"
         ],
-        "at": "2026-12-07T22:53:35Z"
+        "at": "2026-12-07T23:50:10Z"
       },
       "second": {
         "ok": false,
-        "stale": false,
+        "stale": true,
         "reasons": [
-          "last_seen older than 24h"
+          "last_seen older than 72h (stale)"
         ],
-        "at": "2026-12-07T22:54:21Z"
+        "at": "2026-12-07T23:50:55Z"
       },
       "last_seen": "2026-12-04T23:46:13Z",
       "current_project": "Maintenance"
@@ -167,99 +167,99 @@
     "claude-chat": [
       {
         "state": "x",
-        "at": "2026-12-07T20:42:11Z"
-      },
-      {
-        "state": "x",
         "at": "2026-12-07T21:50:44Z"
       },
       {
         "state": "x",
         "at": "2026-12-07T22:54:21Z"
+      },
+      {
+        "state": "x",
+        "at": "2026-12-07T23:50:55Z"
       }
     ],
     "claude-code": [
       {
         "state": "x",
-        "at": "2026-12-07T20:42:11Z"
-      },
-      {
-        "state": "x",
         "at": "2026-12-07T21:50:44Z"
       },
       {
         "state": "x",
         "at": "2026-12-07T22:54:21Z"
+      },
+      {
+        "state": "x",
+        "at": "2026-12-07T23:50:55Z"
       }
     ],
     "codex": [
       {
         "state": "x",
-        "at": "2026-12-07T20:42:11Z"
-      },
-      {
-        "state": "x",
         "at": "2026-12-07T21:50:44Z"
       },
       {
         "state": "x",
         "at": "2026-12-07T22:54:21Z"
+      },
+      {
+        "state": "x",
+        "at": "2026-12-07T23:50:55Z"
       }
     ],
     "chatgpt": [
       {
         "state": "x",
-        "at": "2026-12-07T20:42:11Z"
-      },
-      {
-        "state": "x",
         "at": "2026-12-07T21:50:44Z"
       },
       {
         "state": "x",
         "at": "2026-12-07T22:54:21Z"
+      },
+      {
+        "state": "x",
+        "at": "2026-12-07T23:50:55Z"
       }
     ],
     "gemini": [
       {
         "state": "x",
-        "at": "2026-12-07T20:42:11Z"
-      },
-      {
-        "state": "x",
         "at": "2026-12-07T21:50:44Z"
       },
       {
         "state": "x",
         "at": "2026-12-07T22:54:21Z"
+      },
+      {
+        "state": "x",
+        "at": "2026-12-07T23:50:55Z"
       }
     ],
     "grok": [
       {
         "state": "x",
-        "at": "2026-12-07T20:42:11Z"
-      },
-      {
-        "state": "x",
         "at": "2026-12-07T21:50:44Z"
       },
       {
         "state": "x",
         "at": "2026-12-07T22:54:21Z"
+      },
+      {
+        "state": "x",
+        "at": "2026-12-07T23:50:55Z"
       }
     ],
     "gazlowe": [
       {
         "state": "x",
-        "at": "2026-12-07T20:42:11Z"
-      },
-      {
-        "state": "x",
         "at": "2026-12-07T21:50:44Z"
       },
       {
         "state": "x",
         "at": "2026-12-07T22:54:21Z"
+      },
+      {
+        "state": "x",
+        "at": "2026-12-07T23:50:55Z"
       }
     ]
   },
